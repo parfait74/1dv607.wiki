@@ -1,7 +1,9 @@
 
 * [First Draft](https://github.com/parfait74/1dv607/blob/master/Workshop%201/domainModeling.jpeg)
 
-* [Peer Reviews](https://github.com/parfait74/1dv607/tree/master/Workshop%201/Peer-Review)
+* [Peer Reviews Given](https://github.com/parfait74/1dv607/tree/master/Workshop%201/Peer-Review)
+
+* [Peer Reviews Received](https://github.com/parfait74/1dv607/tree/master/Workshop%201/Received)
 
 * [Final version](https://github.com/parfait74/1dv607/blob/master/Workshop%201/domainModeling_final.jpeg)
 
