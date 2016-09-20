@@ -1,9 +1,9 @@
-First draft for peer review:
-![](https://github.com/parfait74/1dv607/blob/master/Workshop%201/domainModeling.jpeg)
 
-[Peer Reviews](https://github.com/parfait74/1dv607/tree/master/Workshop%201/Peer-Review)
+* [First Draft](https://github.com/parfait74/1dv607/blob/master/Workshop%201/domainModeling.jpeg)
 
+* [Peer Reviews](https://github.com/parfait74/1dv607/tree/master/Workshop%201/Peer-Review)
+
+* [Final version](https://github.com/parfait74/1dv607/blob/master/Workshop%201/domainModeling_final.jpeg)
 Updated the domain model after peer review. 
 Remove the BoatDescription after the comments from the peer review that stated is was
 a common mistake.
-![](https://github.com/parfait74/1dv607/blob/master/Workshop%201/domainModeling_final.jpeg)
